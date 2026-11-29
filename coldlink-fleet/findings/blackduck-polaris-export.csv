@@ -1,0 +1,35 @@
+Issue ID,Issue Type,Severity,Status,Tool,Project,File Path,Line Number,CWE,Description
+PLR-1041,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,7,CWE-798,String literal assigned to property named password
+PLR-1042,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,7,CWE-798,String literal assigned to property named password (release scan)
+PLR-1043,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,4,CWE-798,Token-like string literals in object initializer
+PLR-1044,Sensitive Information Exposure,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,45,CWE-200,Response body includes value derived from credential store
+PLR-1045,Sensitive Information Exposure,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,45,CWE-200,Response body includes value derived from credential store (nightly scan)
+PLR-1046,Missing Authorization,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,48,CWE-862,Handler performs state change after authentication without authorization check
+PLR-1047,Missing Authorization,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,48,CWE-862,Handler performs state change after authentication without authorization check (release scan)
+PLR-1048,Improper Input Validation,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,63,CWE-20,Wildcard value accepted for collection selector
+PLR-1049,Insecure Direct Object Reference,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,42,CWE-639,Resource identifier from URL used without ownership check
+PLR-1050,Use of Weak Hash,Medium,Open,Polaris SAST,coldlink-fleet,src/session.mjs,6,CWE-328,HMAC constructed with SHA-1
+PLR-1051,Hardcoded Cryptographic Key,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,10,CWE-321,Short literal used as signing key
+PLR-1052,Insufficient Session Expiration,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,12,CWE-613,Session lifetime of 720 hours
+PLR-1053,Improper Verification of Cryptographic Signature,Medium,Open,Polaris SAST,coldlink-fleet,src/session.mjs,13,CWE-347,Token payload decoded without signature verification
+PLR-1054,Cross-site Scripting,Medium,Open,Polaris SAST,coldlink-fleet,src/main.ts,109,CWE-79,Angular sanitizer bypassed for server-supplied HTML
+PLR-1055,Cross-site Scripting,Medium,Open,Polaris SAST,coldlink-fleet,src/main.ts,109,CWE-79,Angular sanitizer bypassed for server-supplied HTML (nightly scan)
+BDS-2201,Vulnerable Component,High,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-1321,lodash 4.17.15 prototype pollution (CVE-2020-8203)
+BDS-2202,Vulnerable Component,High,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-1321,lodash 4.17.15 prototype pollution (CVE-2020-8203) (release scan)
+BDS-2203,Vulnerable Component,Medium,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-400,lodash 4.17.15 ReDoS (CVE-2020-28500)
+PLR-1056,Information Exposure Through Logs,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,103,CWE-532,Broker connection details written to stdout
+PLR-1057,Path Traversal,High,Open,Polaris SAST,coldlink-fleet,src/server.mjs,82,CWE-22,File read path derived from request URL
+PLR-1058,Path Traversal,High,Open,Polaris SAST,coldlink-fleet,src/server.mjs,82,CWE-22,File read path derived from request URL (release scan)
+PLR-1059,Command Injection,High,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,46,CWE-78,User-controlled action string reaches dispatch function
+PLR-1060,Server-Side Request Forgery,High,Open,Polaris SAST,coldlink-fleet,src/main.ts,108,CWE-918,Fetch with interpolated URL
+PLR-1061,Open Redirect,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,94,CWE-601,Request URL used in response handling
+PLR-1062,Weak Cryptography,Low,Open,Polaris SAST,coldlink-fleet,src/styles.css,1,CWE-327,Hex literal resembling key material
+PLR-1063,Hardcoded Password,Low,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,1,CWE-259,String array literal near identifier sites
+PLR-1064,Denial of Service,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,22,CWE-400,Request body read without size limit
+PLR-1065,Missing Authentication,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,76,CWE-306,State-changing reset endpoint without authentication
+PLR-1066,Cleartext Transmission,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,102,CWE-319,HTTP listener without TLS
+PLR-1067,Prototype Pollution,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,72,CWE-1321,Deep merge of request body into object
+CVY-3301,Buffer Overflow,Medium,Open,Coverity,coldlink-firmware,firmware/controller.c,40,CWE-120,strcpy into fixed-size note buffer from frame argument (MISRA C:2012 Rule 21.17)
+CVY-3302,Improper Authentication,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,16,CWE-287,Token comparison length taken from caller-supplied token; NULL token accepted
+CVY-3303,Hardcoded Credentials,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,6,CWE-798,Gateway token literal in firmware image
+CVY-3304,Improper Input Validation,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,32,CWE-20,atoi result used as setpoint without range check (MISRA C:2012 Rule 21.7)
