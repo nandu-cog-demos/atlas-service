@@ -1,4 +1,5 @@
 import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
 import { createServer } from 'node:http';
 import { pathToFileURL } from 'node:url';
 import merge from 'lodash/merge.js';
@@ -71,6 +72,13 @@ async function route(req, res, path) {
     const key = `${actor.site}:${actor.role}`;
     preferences[key] = merge(preferences[key] ?? {}, await body(req));
     return json(res, 200, preferences[key]);
+  }
+
+  if (req.method === 'GET' && path === '/api/exports') {
+    const name = new URL(req.url, 'http://localhost').searchParams.get('file') ?? 'fleet-daily.csv';
+    const csv = await readFile(join(process.cwd(), 'exports', name), 'utf8');
+    res.writeHead(200, { 'Content-Type': 'text/csv', 'Content-Disposition': `attachment; filename="${name}"` }).end(csv);
+    return;
   }
 
   if (req.method === 'POST' && path === '/api/demo/reset') return json(res, 200, resetFleet());
