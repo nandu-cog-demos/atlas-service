@@ -1,0 +1,151 @@
+Issue ID,Issue Type,Severity,Status,Tool,Project,File Path,Line Number,CWE/Rule,Description
+MISRA-001,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,14,8.7,Function copy_name has external linkage only within translation unit
+MISRA-002,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,20,10.3,Implicit conversion between different essential types
+MISRA-003,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,26,10.8,Cast of composite expression
+MISRA-004,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,34,15.5,Function has multiple exits
+MISRA-005,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,43,18.1,Pointer arithmetic on an array
+MISRA-006,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,50,10.4,Operands of operator have different essential types
+MISRA-007,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,60,10.3,Implicit conversion from signed result
+MISRA-008,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,65,10.3,Implicit conversion from signed result
+MISRA-009,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,75,21.6,Use of standard library I/O routine
+MISRA-010,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,81,9.1,Automatic object not explicitly initialized
+MISRA-011,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,91,15.5,Multiple points of exit in role helper
+MISRA-012,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,99,10.4,Comparison uses mismatched essential types
+MISRA-013,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,111,21.6,Use of banned string copy function
+MISRA-014,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,115,8.7,Function could have internal linkage
+MISRA-015,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,125,14.2,For loop counter used in expression
+MISRA-016,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,134,10.4,Logical expression mixes essential types
+MISRA-017,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,139,15.5,Multiple exit paths in parser
+MISRA-018,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,143,10.3,Assignment changes signedness
+MISRA-019,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,149,15.5,Else branch omits explicit final return
+MISRA-020,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,164,21.6,Use of string tokenizer from standard library
+MISRA-021,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,170,10.3,Unsigned index conversion
+MISRA-022,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,181,15.5,Multiple points of exit in mode formatter
+MISRA-023,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,194,10.4,Enum comparison has different essential types
+MISRA-024,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,207,21.6,Formatted output uses legacy stream
+MISRA-025,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,10,8.7,Static helper could be made private
+MISRA-026,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,15,10.3,Implicit conversion to signed int
+MISRA-027,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,24,15.5,Multiple points of exit
+MISRA-028,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,34,10.4,Mixed integer operands
+MISRA-029,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,42,9.1,History structure relies on zero initialization
+MISRA-030,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,48,14.2,Counter update in compound expression
+MISRA-031,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,58,10.3,Implicit unsigned conversion
+MISRA-032,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,66,15.5,Early return from latest point lookup
+MISRA-033,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,78,10.8,Cast of aggregate expression
+MISRA-034,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,86,10.3,Long integer to signed integer conversion
+MISRA-035,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,95,15.5,Multiple points of exit
+MISRA-036,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,102,10.4,Relational operands differ in essential type
+MISRA-037,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,112,21.6,Formatted stream output
+MISRA-038,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,119,10.3,Size expression conversion
+MISRA-039,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,129,15.5,Loop helper has multiple exits
+MISRA-040,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,138,8.7,Function is not referenced by another unit
+MISRA-041,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,12,8.7,Static copy helper linkage
+MISRA-042,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,22,10.3,Implicit conversion in alarm weight
+MISRA-043,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,31,15.5,Early exit from frame weight
+MISRA-044,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,43,9.1,State field depends on initialization order
+MISRA-045,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,54,10.4,Unsigned arithmetic operands
+MISRA-046,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,68,14.2,Counter modified in loop
+MISRA-047,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,76,21.6,String copy routine
+MISRA-048,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,89,10.3,Implicit enum conversion
+MISRA-049,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,101,15.5,Multiple returns in alarm formatter
+MISRA-050,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,118,10.8,Cast of expression
+MISRA-051,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,125,10.3,Conversion to unsigned long
+MISRA-052,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,133,15.5,Early return from stale check
+MISRA-053,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,145,10.4,Mixed signed arithmetic
+MISRA-054,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,158,21.6,Formatted diagnostic output
+MISRA-055,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,173,8.7,Record printer linkage
+MISRA-056,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,17,8.7,Token table linkage
+MISRA-057,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,25,15.5,Authentication helper exits early
+MISRA-058,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,31,10.3,Index conversion in token loop
+MISRA-059,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,34,10.4,Comparison of string result
+MISRA-060,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,38,21.6,Legacy string copy
+MISRA-061,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,45,15.5,Switch has direct return
+MISRA-062,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,58,10.3,Size expression conversion
+MISRA-063,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,63,21.6,Formatted output stream
+MISRA-064,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,14,8.7,Field helper linkage
+MISRA-065,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,24,10.3,Pointer difference converted to size
+MISRA-066,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,34,15.5,Field parser multiple exits
+MISRA-067,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,45,10.4,Mixed pointer comparisons
+MISRA-068,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,54,10.3,Atoi result conversion
+MISRA-069,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,60,8.7,Static broadcast helper
+MISRA-070,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,69,14.2,Loop index expression
+MISRA-071,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,77,15.5,Gateway forwarding exits
+MISRA-072,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,91,21.6,Legacy string copy
+MISRA-073,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,98,8.7,Receive function linkage
+MISRA-074,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,108,10.3,Declared frame length conversion
+MISRA-075,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,113,21.6,Unchecked memory copy
+MISRA-076,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,114,18.1,Array boundary arithmetic
+MISRA-077,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,118,15.5,Rejection returns from parser
+MISRA-078,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,130,10.4,Call result conversion
+MISRA-079,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,139,8.7,Line wrapper linkage
+MISRA-080,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,148,14.2,Loop counter update
+MISRA-081,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,18,8.7,Rule count linkage
+MISRA-082,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,25,10.3,Checksum shift conversion
+MISRA-083,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,36,15.5,Field search exit
+MISRA-084,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,46,10.4,Comparison expression types
+MISRA-085,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,58,10.3,Rule maximum conversion
+MISRA-086,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,68,15.5,Sequence validation exit
+MISRA-087,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,82,21.6,String prefix comparison
+MISRA-088,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,94,10.3,Boolean result conversion
+MISRA-089,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,103,21.6,Formatted rule output
+MISRA-090,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,10,8.7,Trace copy linkage
+MISRA-091,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,19,10.3,Length conversion
+MISRA-092,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,29,15.5,Switch return paths
+MISRA-093,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,45,10.4,Trace level comparison
+MISRA-094,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,55,21.6,Formatted trace output
+MISRA-095,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,65,10.3,Count conversion
+MISRA-096,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/demo_chain.c,14,10.3,Length formatting conversion
+MISRA-097,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/demo_chain.c,31,15.5,Loop helper early return
+MISRA-098,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/demo_chain.c,43,21.6,Formatted command output
+MISRA-099,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/test_gateway.c,15,10.3,Length formatting conversion
+MISRA-100,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/test_gateway.c,29,15.5,Assertion branch exit
+MISRA-101,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/test_gateway.c,42,10.3,Unit pointer conversion
+MISRA-102,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/test_gateway.c,57,8.7,Test helper linkage
+MISRA-103,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/test_controller.c,15,8.7,Identity factory linkage
+MISRA-104,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/test_controller.c,29,21.6,Legacy string copy in fixture
+MISRA-105,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/test_controller.c,50,10.3,Frame size conversion
+MISRA-106,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/test_controller.c,67,15.5,Assertion helper exits
+MISRA-107,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/overflow_probe.c,12,21.6,Legacy string copy in probe
+MISRA-108,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/overflow_probe.c,14,10.3,Size increment conversion
+MISRA-109,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/overflow_probe.c,18,21.6,Formatted probe output
+MISRA-110,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,113,21.6,Duplicate unchecked frame copy report
+DUP-001,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,113,21.6,Duplicate report from nightly Coverity stream
+DUP-002,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,111,21.6,Duplicate report from release Coverity stream
+DUP-003,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,17,8.7,Duplicate report from incremental Coverity stream
+DUP-004,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,112,21.6,Duplicate report from nightly Coverity stream
+DUP-005,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,103,21.6,Duplicate report from release Coverity stream
+DUP-006,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,75,21.6,Duplicate report from incremental Coverity stream
+DUP-007,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,158,21.6,Duplicate report from nightly Coverity stream
+DUP-008,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,91,21.6,Duplicate report from release Coverity stream
+DUP-009,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/trace.c,55,21.6,Duplicate report from incremental Coverity stream
+DUP-010,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/controller.c,143,10.3,Duplicate report from nightly Coverity stream
+DUP-011,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/gateway.c,108,10.3,Duplicate report from release Coverity stream
+DUP-012,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/diagnostics.c,145,10.4,Duplicate report from incremental Coverity stream
+DUP-013,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,firmware/telemetry.c,95,15.5,Duplicate report from nightly Coverity stream
+DUP-014,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/protocol.c,68,15.5,Duplicate report from release Coverity stream
+DUP-015,MISRA C:2012,Low,Open,Coverity,Arctis ColdLink Controller,gateway/auth.c,31,10.3,Duplicate report from incremental Coverity stream
+POL-001,Memory buffer overflow,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,113,CWE-120,Declared frame length is copied into a fixed gateway buffer
+POL-002,Hardcoded credential,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/auth.c,17,CWE-798,Operator token is embedded in the gateway image
+POL-003,Format string,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,75,CWE-134,Operator note reaches printf as the format string
+POL-004,Unchecked conversion,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,60,CWE-20,Setpoint uses atoi without range validation
+POL-005,Stack buffer overflow,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,114,CWE-121,Terminator is written at an unchecked declared index
+POL-006,Buffer overflow,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,111,CWE-121,Note copy does not bound the destination
+POL-007,Hardcoded signing key,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/auth.c,23,CWE-321,Gateway signing key is compiled into the image
+POL-008,Unchecked conversion,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,54,CWE-20,Broadcast flag uses unchecked atoi
+POL-009,Command injection,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,166,CWE-77,Legacy delimiter forwards multiple commands
+POL-010,Unbounded copy,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,113,CWE-119,Frame assembler trusts message length
+POL-011,Hardcoded credential,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/auth.c,18,CWE-798,Viewer token is embedded in the gateway image
+POL-012,Format string,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,75,CWE-134,Repeated report for nonliteral logging argument
+POL-013,Unchecked conversion,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,65,CWE-20,Defrost flag accepts arbitrary numeric text
+POL-014,Stack buffer overflow,Medium,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,113,CWE-120,Repeated report from release scan
+POL-015,Weak authentication storage,Low,Open,Black Duck Polaris,Arctis ColdLink Controller,gateway/auth.c,16,CWE-312,Token table is readable in the binary
+FP-001,Buffer overflow,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,20,CWE-120,False positive: bounded copy_name truncates before its terminator
+FP-002,Dead code,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/protocol.c,68,CWE-561,False positive: sequence validation is called by the diagnostic fixture
+FP-003,Hardcoded secret,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,firmware/controller.c,87,CWE-798,False positive: ready is a non-secret status label
+FP-004,Path traversal,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,21,CWE-22,False positive: field_value searches an in-memory frame only
+FP-005,Command injection,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/protocol.c,94,CWE-77,False positive: protocol_is_command only compares fixed prefixes
+FP-006,Buffer overflow,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,firmware/telemetry.c,42,CWE-120,False positive: telemetry history is a fixed array with modular indexing
+FP-007,Information exposure,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/demo_chain.c,43,CWE-200,False positive: printed values are deterministic fixture state
+FP-008,Weak crypto,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/protocol.c,25,CWE-327,False positive: checksum is a display-only fixture helper
+FP-009,Null dereference,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/gateway.c,155,CWE-476,False positive: gateway_unit returns NULL only after a checked bound
+FP-010,Hardcoded password,Low,Closed,Black Duck Polaris,Arctis ColdLink Controller,gateway/auth.c,63,CWE-798,False positive: record count is not an authentication value
