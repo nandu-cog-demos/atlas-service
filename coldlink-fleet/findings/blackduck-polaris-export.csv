@@ -29,3 +29,7 @@ PLR-1064,Denial of Service,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mj
 PLR-1065,Missing Authentication,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,76,CWE-306,State-changing reset endpoint without authentication
 PLR-1066,Cleartext Transmission,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,102,CWE-319,HTTP listener without TLS
 PLR-1067,Prototype Pollution,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,72,CWE-1321,Deep merge of request body into object
+CVY-3301,Buffer Overflow,Medium,Open,Coverity,coldlink-firmware,firmware/controller.c,40,CWE-120,strcpy into fixed-size note buffer from frame argument (MISRA C:2012 Rule 21.17)
+CVY-3302,Improper Authentication,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,16,CWE-287,Token comparison length taken from caller-supplied token; NULL token accepted
+CVY-3303,Hardcoded Credentials,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,6,CWE-798,Gateway token literal in firmware image
+CVY-3304,Improper Input Validation,Low,Open,Coverity,coldlink-firmware,firmware/controller.c,32,CWE-20,atoi result used as setpoint without range check (MISRA C:2012 Rule 21.7)

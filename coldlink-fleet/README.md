@@ -17,6 +17,10 @@ npm start
 
 Open http://127.0.0.1:4173. Click a unit for detail. **Reset fleet state** (or `POST /api/demo/reset`) restores the seeded telemetry after a demo.
 
+## Controller firmware
+
+`firmware/` is the C99 reefer controller that parses gateway command frames (`SETP`, `DEFR`, `NOTE`). Build and test it with `make -C firmware test`.
+
 ## API
 
 | Method | Path | Purpose |
@@ -33,4 +37,4 @@ Open http://127.0.0.1:4173. Click a unit for detail. **Reset fleet state** (or `
 
 - [Architecture](docs/architecture.md)
 - [Threat model and local severity rules](docs/security/threat-model.md)
-- [Scanner backlog](findings/blackduck-polaris-export.csv): 30 Polaris/Black Duck-style records against this code, scanner severities as reported.
+- [Scanner backlog](findings/blackduck-polaris-export.csv): 34 Polaris/Black Duck SCA/Coverity-style records against this code, scanner severities as reported.
