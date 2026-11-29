@@ -2,7 +2,7 @@ import 'zone.js';
 import '@angular/compiler';
 import { CommonModule } from '@angular/common';
 import { Component, OnInit } from '@angular/core';
-import { bootstrapApplication } from '@angular/platform-browser';
+import { bootstrapApplication, DomSanitizer, SafeHtml } from '@angular/platform-browser';
 
 interface Unit {
   id: string;
@@ -11,12 +11,7 @@ interface Unit {
   setpoint: number;
   nextDefrost: string;
   status: string;
-}
-
-interface PolicyCase {
-  id: string;
-  label: string;
-  result: string;
+  notes: string;
 }
 
 async function read<T>(path: string): Promise<T> {
@@ -32,7 +27,7 @@ async function read<T>(path: string): Promise<T> {
   template: `
     <header class="topbar">
       <div class="identity"><span class="glyph" aria-hidden="true">✳</span><div>Arctis ColdLink<small>FLEET OPERATIONS</small></div></div>
-      <span class="mode"><i></i> Read-only simulator</span>
+      <span class="mode"><i></i> Northwest network</span>
     </header>
     <main>
       <div class="intro">
@@ -57,22 +52,22 @@ async function read<T>(path: string): Promise<T> {
             <div class="table-scroll"><table>
               <caption class="sr-only">Unit telemetry and next defrost windows</caption>
               <thead><tr><th scope="col">Unit</th><th scope="col">Site</th><th scope="col">Current</th><th scope="col">Setpoint</th><th scope="col">Next defrost</th><th scope="col">Status</th></tr></thead>
-              <tbody><tr *ngFor="let unit of filteredUnits">
+              <tbody><tr *ngFor="let unit of filteredUnits" (click)="open(unit)" [class.selected]="detail?.id === unit.id">
                 <th scope="row">{{ unit.id }}</th><td>{{ unit.site }}</td>
                 <td [class.warn]="unit.status === 'Excursion'">{{ unit.temperature | number:'1.1-1' }} °C</td>
                 <td>{{ unit.setpoint | number:'1.1-1' }} °C</td><td>{{ unit.nextDefrost }}</td>
-                <td><span class="badge" [class.warn]="unit.status === 'Excursion'" [class.queued]="unit.status === 'Defrost scheduled'">{{ unit.status }}</span></td>
+                <td><span class="badge" [class.warn]="unit.status === 'Excursion'" [class.queued]="unit.status === 'Defrost scheduled' || unit.status === 'Defrosting'">{{ unit.status }}</span></td>
               </tr></tbody>
             </table></div>
           </section>
           <aside class="panel policy">
-            <p class="eyebrow">SAFETY CONTROLS</p><h2>Command policy</h2>
-            <p>Review the expected decision for a fixed scenario. No command is issued.</p>
-            <div class="case-list" aria-label="Policy scenarios">
-              <button *ngFor="let item of cases" type="button" [attr.aria-pressed]="selected?.id === item.id" (click)="selected = item">{{ item.label }}</button>
-            </div>
-            <div class="decision" aria-live="polite" *ngIf="selected"><span>POLICY DECISION</span><strong>{{ selected.result }}</strong></div>
-            <p class="fineprint">This console is not connected to physical equipment.</p>
+            <p class="eyebrow">UNIT DETAIL</p><h2>{{ detail?.id || 'Select a unit' }}</h2>
+            <ng-container *ngIf="detail">
+              <p>{{ detail.site }} · setpoint {{ detail.setpoint | number:'1.1-1' }} °C · next defrost {{ detail.nextDefrost }}</p>
+              <div class="decision"><span>OPERATOR NOTES</span><div [innerHTML]="notes"></div></div>
+            </ng-container>
+            <p *ngIf="!detail">Choose a row to see its service notes.</p>
+            <button type="button" class="reset" (click)="reset()">Reset fleet state</button>
           </aside>
         </div>
       </ng-container>
@@ -81,31 +76,43 @@ async function read<T>(path: string): Promise<T> {
 })
 class FleetOverview implements OnInit {
   units: Unit[] = [];
-  cases: PolicyCase[] = [];
   sites: string[] = [];
   site = '';
   snapshotAt = '';
   error = false;
-  selected?: PolicyCase;
+  detail?: Unit;
+  notes: SafeHtml = '';
+
+  constructor(private sanitizer: DomSanitizer) {}
 
   get excursions(): number { return this.units.filter(unit => unit.status === 'Excursion').length; }
-  get queued(): number { return this.units.filter(unit => unit.status === 'Defrost scheduled').length; }
+  get queued(): number { return this.units.filter(unit => unit.status === 'Defrost scheduled' || unit.status === 'Defrosting').length; }
   get filteredUnits(): Unit[] { return this.units.filter(unit => !this.site || unit.site === this.site); }
 
   async ngOnInit(): Promise<void> {
     try {
-      const [fleet, cases] = await Promise.all([
-        read<{ units: Unit[]; sites: string[]; snapshotAt: string }>('/api/fleet'),
-        read<PolicyCase[]>('/api/policy-cases')
-      ]);
-      this.units = fleet.units;
-      this.sites = fleet.sites;
-      this.snapshotAt = fleet.snapshotAt;
-      this.cases = cases;
-      this.selected = cases[0];
+      await this.load();
     } catch {
       this.error = true;
     }
+  }
+
+  async load(): Promise<void> {
+    const fleet = await read<{ units: Unit[]; sites: string[]; snapshotAt: string }>('/api/fleet');
+    this.units = fleet.units;
+    this.sites = fleet.sites;
+    this.snapshotAt = fleet.snapshotAt;
+  }
+
+  async open(unit: Unit): Promise<void> {
+    this.detail = await read<Unit>(`/api/units/${unit.id}`);
+    this.notes = this.sanitizer.bypassSecurityTrustHtml(this.detail.notes || 'No notes.');
+  }
+
+  async reset(): Promise<void> {
+    await fetch('/api/demo/reset', { method: 'POST' });
+    this.detail = undefined;
+    await this.load();
   }
 }
 

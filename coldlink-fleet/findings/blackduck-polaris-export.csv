@@ -1,31 +1,31 @@
-Issue ID,Issue Type,Severity,Status,Tool,Project,File Path,Line Number,Description
-ACL-001,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Fictional historical broker credential exposure
-ACL-002,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Same exposure reported in nightly scan
-ACL-003,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Same exposure reported in release scan
-ACL-004,Tenant isolation,Medium,Open,Coverity,Northwest Fleet,historical/telemetry/service.ts,93,Fictional historical cross-site visibility concern
-ACL-005,Tenant isolation,Medium,Open,Coverity,Northwest Fleet,historical/telemetry/service.ts,93,Same site isolation concern in nightly scan
-ACL-006,Role enforcement,Medium,Open,Coverity,Northwest Fleet,historical/operations/policy.ts,41,Fictional historical command approval boundary concern
-ACL-007,Role enforcement,Medium,Open,Coverity,Northwest Fleet,historical/operations/policy.ts,41,Same role concern in release scan
-ACL-008,Target restriction,Low,Open,Coverity,Northwest Fleet,historical/operations/scope.ts,56,Fictional historical device scope concern
-ACL-009,Target restriction,Low,Open,Coverity,Northwest Fleet,historical/operations/scope.ts,56,Same scope concern in nightly scan
-ACL-010,Dependency advisory,Medium,Open,Black Duck SCA,Northwest Fleet,historical/web/package-lock.json,116,Fictional advisory on a retired UI widget
-ACL-011,Dependency advisory,Medium,Open,Black Duck SCA,Northwest Fleet,historical/web/package-lock.json,116,Same retired widget advisory in release scan
-ACL-012,Untrusted rendering,Medium,Open,Coverity,Northwest Fleet,historical/web/notes.ts,26,Fictional historical finding in operator notes display
-ACL-013,Untrusted rendering,Medium,Open,Coverity,Northwest Fleet,historical/web/notes.ts,26,Same notes display finding in nightly scan
-ACL-014,Token configuration,Low,Open,Coverity,Northwest Fleet,historical/identity/settings.ts,74,Fictional historical session signing configuration concern
-ACL-015,Token configuration,Low,Open,Coverity,Northwest Fleet,historical/identity/settings.ts,74,Same session signing concern in release scan
-ACL-016,Command injection,High,Open,Coverity,Northwest Fleet,src/command-policy.mjs,1,Reported sink is a pure function with no process execution
-ACL-017,Server-side request forgery,High,Open,Coverity,Northwest Fleet,src/main.ts,23,Report mistakes a fixed same-origin browser request for a server-side fetch
-ACL-018,Hardcoded password,Low,Open,Coverity,Northwest Fleet,src/fleet.mjs,1,Reported secret is a public city name
-ACL-019,Open redirect,Low,Open,Coverity,Northwest Fleet,src/server.mjs,27,Reported path dispatch does not issue redirects
-ACL-020,Path traversal,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,8,URL selects from a fixed asset map and is not used as a file path
-ACL-021,Path traversal,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,8,Same fixed asset map report in release scan
-ACL-022,Information exposure,Low,Open,Coverity,Northwest Fleet,src/fleet.mjs,2,Reported values are fabricated schedule times
-ACL-023,Missing access control,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,17,Read-only fixture server rejects non-GET requests
-ACL-024,Weak encryption,Low,Open,Coverity,Northwest Fleet,src/styles.css,1,Reported hexadecimal literal is a CSS color
-ACL-025,Weak encryption,Low,Open,Coverity,Northwest Fleet,src/styles.css,1,Same CSS color report in nightly scan
-ACL-026,Embedded credential,Low,Open,Coverity,Northwest Fleet,src/command-policy.mjs,1,Reported value is an enum label for a simulated actor role
-ACL-027,Cross-site scripting,Medium,Open,Coverity,Northwest Fleet,src/main.ts,64,Reported template expression uses escaped Angular interpolation
-ACL-028,Unprotected transport,Low,Open,Coverity,Northwest Fleet,src/server.mjs,43,Local listener is a loopback-only simulator with no credentials
-ACL-029,Data exposure,Low,Open,Coverity,Northwest Fleet,src/command-policy.mjs,8,Reported status string contains no live command or account information
-ACL-030,Sensitive data logging,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,44,Startup log records only a local URL
+Issue ID,Issue Type,Severity,Status,Tool,Project,File Path,Line Number,CWE,Description
+PLR-1041,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,7,CWE-798,String literal assigned to property named password
+PLR-1042,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,7,CWE-798,String literal assigned to property named password (release scan)
+PLR-1043,Hardcoded Credentials,Low,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,4,CWE-798,Token-like string literals in object initializer
+PLR-1044,Sensitive Information Exposure,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,45,CWE-200,Response body includes value derived from credential store
+PLR-1045,Sensitive Information Exposure,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,45,CWE-200,Response body includes value derived from credential store (nightly scan)
+PLR-1046,Missing Authorization,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,48,CWE-862,Handler performs state change after authentication without authorization check
+PLR-1047,Missing Authorization,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,48,CWE-862,Handler performs state change after authentication without authorization check (release scan)
+PLR-1048,Improper Input Validation,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,63,CWE-20,Wildcard value accepted for collection selector
+PLR-1049,Insecure Direct Object Reference,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,42,CWE-639,Resource identifier from URL used without ownership check
+PLR-1050,Use of Weak Hash,Medium,Open,Polaris SAST,coldlink-fleet,src/session.mjs,6,CWE-328,HMAC constructed with SHA-1
+PLR-1051,Hardcoded Cryptographic Key,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,10,CWE-321,Short literal used as signing key
+PLR-1052,Insufficient Session Expiration,Low,Open,Polaris SAST,coldlink-fleet,src/config.mjs,12,CWE-613,Session lifetime of 720 hours
+PLR-1053,Improper Verification of Cryptographic Signature,Medium,Open,Polaris SAST,coldlink-fleet,src/session.mjs,13,CWE-347,Token payload decoded without signature verification
+PLR-1054,Cross-site Scripting,Medium,Open,Polaris SAST,coldlink-fleet,src/main.ts,109,CWE-79,Angular sanitizer bypassed for server-supplied HTML
+PLR-1055,Cross-site Scripting,Medium,Open,Polaris SAST,coldlink-fleet,src/main.ts,109,CWE-79,Angular sanitizer bypassed for server-supplied HTML (nightly scan)
+BDS-2201,Vulnerable Component,High,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-1321,lodash 4.17.15 prototype pollution (CVE-2020-8203)
+BDS-2202,Vulnerable Component,High,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-1321,lodash 4.17.15 prototype pollution (CVE-2020-8203) (release scan)
+BDS-2203,Vulnerable Component,Medium,Open,Black Duck SCA,coldlink-fleet,package.json,16,CWE-400,lodash 4.17.15 ReDoS (CVE-2020-28500)
+PLR-1056,Information Exposure Through Logs,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,103,CWE-532,Broker connection details written to stdout
+PLR-1057,Path Traversal,High,Open,Polaris SAST,coldlink-fleet,src/server.mjs,82,CWE-22,File read path derived from request URL
+PLR-1058,Path Traversal,High,Open,Polaris SAST,coldlink-fleet,src/server.mjs,82,CWE-22,File read path derived from request URL (release scan)
+PLR-1059,Command Injection,High,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,46,CWE-78,User-controlled action string reaches dispatch function
+PLR-1060,Server-Side Request Forgery,High,Open,Polaris SAST,coldlink-fleet,src/main.ts,108,CWE-918,Fetch with interpolated URL
+PLR-1061,Open Redirect,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,94,CWE-601,Request URL used in response handling
+PLR-1062,Weak Cryptography,Low,Open,Polaris SAST,coldlink-fleet,src/styles.css,1,CWE-327,Hex literal resembling key material
+PLR-1063,Hardcoded Password,Low,Open,Polaris SAST,coldlink-fleet,src/fleet.mjs,1,CWE-259,String array literal near identifier sites
+PLR-1064,Denial of Service,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,22,CWE-400,Request body read without size limit
+PLR-1065,Missing Authentication,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,76,CWE-306,State-changing reset endpoint without authentication
+PLR-1066,Cleartext Transmission,Low,Open,Polaris SAST,coldlink-fleet,src/server.mjs,102,CWE-319,HTTP listener without TLS
+PLR-1067,Prototype Pollution,Medium,Open,Polaris SAST,coldlink-fleet,src/server.mjs,72,CWE-1321,Deep merge of request body into object

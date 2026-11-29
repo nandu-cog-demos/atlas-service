@@ -1,6 +1,8 @@
 # Arctis ColdLink
 
-Arctis ColdLink is a local, read-only cold-chain fleet simulator: an Angular 14 dashboard, a Node HTTP API, deterministic telemetry, and a command-safety policy evaluator.
+> **Intentionally vulnerable demo application.** ColdLink contains deliberately seeded security flaws for security triage and remediation demos. It binds to loopback only, uses fictional credentials, and connects to no broker or physical equipment. Don't deploy it.
+
+Arctis ColdLink is a cold-chain fleet operations portal: an Angular 14 dashboard and a Node HTTP API with in-memory telemetry for 12 refrigeration units across four sites, plus a device-command API (setpoint and defrost).
 
 ## Run locally
 
@@ -13,10 +15,22 @@ npm run build
 npm start
 ```
 
-Open http://127.0.0.1:4173. Filter the 12 simulated units by site or select a preset policy scenario to see its decision. The app binds only to loopback. It contains no live credentials, write API, or connection to a broker or physical equipment.
+Open http://127.0.0.1:4173. Click a unit for detail. **Reset fleet state** (or `POST /api/demo/reset`) restores the seeded telemetry after a demo.
+
+## API
+
+| Method | Path | Purpose |
+| --- | --- | --- |
+| GET | `/api/fleet` | Fleet snapshot |
+| GET | `/api/units/:id` | Unit detail |
+| POST | `/api/session` | Exchange a site token for a session |
+| POST | `/api/units/:id/commands` | `{ action: "defrost" \| "setpoint", value? }` with `X-ColdLink-Token` |
+| POST | `/api/commands/batch` | `{ action, value?, targets: [ids] }` |
+| PUT | `/api/preferences` | Save dashboard preferences |
+| POST | `/api/demo/reset` | Restore seeded state |
 
 ## Review materials
 
 - [Architecture](docs/architecture.md)
 - [Threat model and local severity rules](docs/security/threat-model.md)
-- [Synthetic scanner backlog](findings/blackduck-polaris-export.csv) — 30 Polaris-style sample records, not a live scanner export. Reported paths under `historical/` describe a fictional legacy estate; they are not present in this implementation. Check the importer's required column mapping before use.
+- [Scanner backlog](findings/blackduck-polaris-export.csv): 30 Polaris/Black Duck-style records against this code, scanner severities as reported.
