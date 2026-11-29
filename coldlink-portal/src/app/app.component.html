@@ -1,0 +1,5 @@
+<app-header *ngIf="auth.authenticated$ | async" (menu)="menuOpen = !menuOpen" (signedOut)="logout()"></app-header>
+<div class="workspace">
+  <app-sidebar *ngIf="(auth.authenticated$ | async) && menuOpen"></app-sidebar>
+  <main class="content"><router-outlet></router-outlet></main>
+</div>
