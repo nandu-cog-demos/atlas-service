@@ -1,0 +1,23 @@
+{
+  "name": "coldlink-fleet",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "esbuild src/main.ts --bundle --minify --target=es2016 --outfile=dist/main.js",
+    "start": "node src/server.mjs",
+    "test": "node --test src/*.test.mjs"
+  },
+  "dependencies": {
+    "@angular/common": "14.3.0",
+    "@angular/compiler": "14.3.0",
+    "@angular/core": "14.3.0",
+    "@angular/platform-browser": "14.3.0",
+    "lodash": "4.17.15",
+    "rxjs": "7.8.2",
+    "zone.js": "0.11.8"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.3"
+  }
+}
