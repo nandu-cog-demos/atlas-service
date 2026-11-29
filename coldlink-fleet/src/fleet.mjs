@@ -47,7 +47,7 @@ export function applyCommand(unit, action, value) {
   if (action === 'defrost') {
     unit.status = 'Defrosting';
     unit.nextDefrost = 'Now';
-  } else if (action === 'setpoint') {
+  } else if (action === 'setpoint' && Number.isFinite(Number(value)) && value !== null && value !== '') {
     unit.setpoint = Number(value);
   } else {
     return false;
