@@ -1,7 +1,7 @@
 import 'zone.js';
 import '@angular/compiler';
 import { CommonModule } from '@angular/common';
-import { Component, OnInit } from '@angular/core';
+import { Component, inject, OnInit } from '@angular/core';
 import { bootstrapApplication, DomSanitizer, SafeHtml } from '@angular/platform-browser';
 
 interface Unit {
@@ -83,7 +83,7 @@ class FleetOverview implements OnInit {
   detail?: Unit;
   notes: SafeHtml = '';
 
-  constructor(private sanitizer: DomSanitizer) {}
+  private sanitizer = inject(DomSanitizer);
 
   get excursions(): number { return this.units.filter(unit => unit.status === 'Excursion').length; }
   get queued(): number { return this.units.filter(unit => unit.status === 'Defrost scheduled' || unit.status === 'Defrosting').length; }
