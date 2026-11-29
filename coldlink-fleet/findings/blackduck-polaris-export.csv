@@ -1,0 +1,31 @@
+Issue ID,Issue Type,Severity,Status,Tool,Project,File Path,Line Number,Description
+ACL-001,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Fictional historical broker credential exposure
+ACL-002,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Same exposure reported in nightly scan
+ACL-003,Embedded credential,Low,Open,Coverity,Northwest Fleet,historical/transport/config.ts,18,Same exposure reported in release scan
+ACL-004,Tenant isolation,Medium,Open,Coverity,Northwest Fleet,historical/telemetry/service.ts,93,Fictional historical cross-site visibility concern
+ACL-005,Tenant isolation,Medium,Open,Coverity,Northwest Fleet,historical/telemetry/service.ts,93,Same site isolation concern in nightly scan
+ACL-006,Role enforcement,Medium,Open,Coverity,Northwest Fleet,historical/operations/policy.ts,41,Fictional historical command approval boundary concern
+ACL-007,Role enforcement,Medium,Open,Coverity,Northwest Fleet,historical/operations/policy.ts,41,Same role concern in release scan
+ACL-008,Target restriction,Low,Open,Coverity,Northwest Fleet,historical/operations/scope.ts,56,Fictional historical device scope concern
+ACL-009,Target restriction,Low,Open,Coverity,Northwest Fleet,historical/operations/scope.ts,56,Same scope concern in nightly scan
+ACL-010,Dependency advisory,Medium,Open,Black Duck SCA,Northwest Fleet,historical/web/package-lock.json,116,Fictional advisory on a retired UI widget
+ACL-011,Dependency advisory,Medium,Open,Black Duck SCA,Northwest Fleet,historical/web/package-lock.json,116,Same retired widget advisory in release scan
+ACL-012,Untrusted rendering,Medium,Open,Coverity,Northwest Fleet,historical/web/notes.ts,26,Fictional historical finding in operator notes display
+ACL-013,Untrusted rendering,Medium,Open,Coverity,Northwest Fleet,historical/web/notes.ts,26,Same notes display finding in nightly scan
+ACL-014,Token configuration,Low,Open,Coverity,Northwest Fleet,historical/identity/settings.ts,74,Fictional historical session signing configuration concern
+ACL-015,Token configuration,Low,Open,Coverity,Northwest Fleet,historical/identity/settings.ts,74,Same session signing concern in release scan
+ACL-016,Command injection,High,Open,Coverity,Northwest Fleet,src/command-policy.mjs,1,Reported sink is a pure function with no process execution
+ACL-017,Server-side request forgery,High,Open,Coverity,Northwest Fleet,src/main.ts,23,Report mistakes a fixed same-origin browser request for a server-side fetch
+ACL-018,Hardcoded password,Low,Open,Coverity,Northwest Fleet,src/fleet.mjs,1,Reported secret is a public city name
+ACL-019,Open redirect,Low,Open,Coverity,Northwest Fleet,src/server.mjs,27,Reported path dispatch does not issue redirects
+ACL-020,Path traversal,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,8,URL selects from a fixed asset map and is not used as a file path
+ACL-021,Path traversal,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,8,Same fixed asset map report in release scan
+ACL-022,Information exposure,Low,Open,Coverity,Northwest Fleet,src/fleet.mjs,2,Reported values are fabricated schedule times
+ACL-023,Missing access control,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,17,Read-only fixture server rejects non-GET requests
+ACL-024,Weak encryption,Low,Open,Coverity,Northwest Fleet,src/styles.css,1,Reported hexadecimal literal is a CSS color
+ACL-025,Weak encryption,Low,Open,Coverity,Northwest Fleet,src/styles.css,1,Same CSS color report in nightly scan
+ACL-026,Embedded credential,Low,Open,Coverity,Northwest Fleet,src/command-policy.mjs,1,Reported value is an enum label for a simulated actor role
+ACL-027,Cross-site scripting,Medium,Open,Coverity,Northwest Fleet,src/main.ts,64,Reported template expression uses escaped Angular interpolation
+ACL-028,Unprotected transport,Low,Open,Coverity,Northwest Fleet,src/server.mjs,43,Local listener is a loopback-only simulator with no credentials
+ACL-029,Data exposure,Low,Open,Coverity,Northwest Fleet,src/command-policy.mjs,8,Reported status string contains no live command or account information
+ACL-030,Sensitive data logging,Medium,Open,Coverity,Northwest Fleet,src/server.mjs,44,Startup log records only a local URL
